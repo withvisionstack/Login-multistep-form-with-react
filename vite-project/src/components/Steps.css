@@ -1,0 +1,39 @@
+.steps {
+  display: flex;
+  justify-content: space-between; /* espaça os passos igualmente */
+  max-width: 800px; /* igual ao container do formulário */
+  margin: 0 auto 20px auto; /* centraliza e dá espaço abaixo */
+  padding: 10px 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  box-sizing: border-box;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(96, 89, 89);
+  font-weight: 600;
+  cursor: default;
+}
+
+.step svg {
+  font-size: 32px;
+  margin-bottom: 6px;
+  color: #bbb; /* cor padrão */
+}
+
+.step.active svg {
+  color: #007bff; /* azul para o passo ativo */
+}
+
+.step.active p {
+  color: #007bff;
+}
+
+.step p {
+  margin: 0;
+  font-size: 14px;
+}

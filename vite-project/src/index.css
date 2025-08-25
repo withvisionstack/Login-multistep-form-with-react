@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(240, 233, 233);
+  margin: 0;
+  padding: 0;
+  font-family: "Ubuntu", sans-serif;
+  color: rgba(0, 0, 0, 0.975);
+}
+
+.app {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+/* Header */
+.header {
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin: 0 0 10px 0;
+  height: 20px;
+}
+
+p {
+  color: rgb(96, 89, 89);
+  margin: 0 0 15px 0;
+}
+
+/* Container principal do formulário e steps */
+.form-container {
+  border: 2px solid #ccc;
+  padding: 30px 40px;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(96, 89, 89);
+  font-weight: 600;
+  cursor: default;
+}
+
+.step svg {
+  font-size: 300px;
+  margin-bottom: 200px;
+  color: #bbb;
+}
+
+.step.active svg {
+  color: #007bff;
+}
+
+.step.active p {
+  color: #007bff;
+}
+
+.step p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Área dos inputs do formulário */
+.inputs-container {
+  /* Se quiser pode definir altura, margem etc aqui */
+  min-height: 350px;
+}
+
+/* Container dos botões */
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+/* Área dos botões */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.actions button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.actions button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.actions svg {
+  font-size: 20px;
+}
